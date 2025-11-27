@@ -68,13 +68,13 @@ const Welcome = () => {
           <div className="mt-12 pt-8 border-t border-gray-200">
             <div className="flex justify-center mb-4">
               <img
-                src="https://hospitalvozandes.com/wp-content/uploads/2023/05/LOGO-VOZANDES-QUITO-COLOR.svg"
+                src="https://customer-assets.emergentagent.com/job_shared-diabetes/artifacts/ecn6sy7l_image.png"
                 alt="Hospital Vozandes Quito"
-                className="h-12"
+                className="h-16 object-contain"
               />
             </div>
             <p className="text-center text-xs text-gray-500">
-              © 2024 Diabetes Care HVQ. Cuidando tu salud con tecnología.
+              © 2025 Diabetes Care HVQ. Cuidando tu salud con tecnología.
             </p>
             <p className="text-center text-xs text-gray-400 mt-1">
               Derechos reservados - Angel Padilla Hernández
