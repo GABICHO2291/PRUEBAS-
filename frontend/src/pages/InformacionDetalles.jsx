@@ -57,7 +57,7 @@ const InformacionDetalles = () => {
         </div>
 
         <Tabs value={activeTab} onValueChange={setActiveTab} className="w-full">
-          <TabsList className="grid w-full grid-cols-5 mb-8 h-auto">
+          <TabsList className="grid w-full grid-cols-6 mb-8 h-auto">
             <TabsTrigger value="conceptos" className="flex items-center gap-2 py-3">
               <BookOpen className="w-4 h-4" />
               <span className="hidden sm:inline">Conceptos Básicos</span>
@@ -73,6 +73,10 @@ const InformacionDetalles = () => {
             <TabsTrigger value="diagnostico" className="flex items-center gap-2 py-3">
               <Stethoscope className="w-4 h-4" />
               <span className="hidden sm:inline">Diagnóstico</span>
+            </TabsTrigger>
+            <TabsTrigger value="prevencion" className="flex items-center gap-2 py-3">
+              <ShieldCheck className="w-4 h-4" />
+              <span className="hidden sm:inline">Prevención</span>
             </TabsTrigger>
             <TabsTrigger value="complicaciones" className="flex items-center gap-2 py-3">
               <AlertCircle className="w-4 h-4" />
