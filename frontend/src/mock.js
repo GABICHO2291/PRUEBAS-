@@ -1,0 +1,337 @@
+// Mock data para la aplicación de Diabetes Care HVQ
+
+export const diabetesInfo = {
+  conceptosBasicos: {
+    queEsDiabetes: {
+      titulo: "¿Qué es la diabetes?",
+      contenido: "La diabetes es una enfermedad crónica que aparece cuando el páncreas no produce suficiente insulina o cuando el organismo no utiliza eficazmente la insulina que produce.",
+      contenido2: "La insulina es una hormona que regula el azúcar en la sangre. El efecto de la diabetes no controlado es la hiperglucemia (aumento del azúcar en sangre), que con el tiempo daña gravemente muchos órganos y sistemas.",
+      datosImportantes: [
+        "Más de 400 millones de personas viven con diabetes en el mundo",
+        "La diabetes es una de las principales causas de ceguera, insuficiencia renal, infarto, accidente cerebrovascular y amputación.",
+        "Con un diagnóstico temprano y tratamiento adecuado, se puede vivir una vida plena"
+      ]
+    },
+    tiposDiabetes: {
+      titulo: "Tipos de diabetes",
+      descripcion: "Existen diferentes tipos de diabetes, cada uno con características y tratamientos específicos. Es importante conocer las diferencias para entender mejor tu condición.",
+      tipos: [
+        {
+          nombre: "Diabetes Tipo 1",
+          color: "red",
+          descripcion: "El páncreas produce poca o ninguna insulina.",
+          caracteristicas: [
+            "Generalmente se desarrolla en niños y adultos jóvenes.",
+            "Representa el 5-10% de todos los casos de diabetes.",
+            "Requiere inyecciones diarias de insulina.",
+            "No se puede prevenir con el estilo de vida actual."
+          ]
+        },
+        {
+          nombre: "Diabetes Tipo 2",
+          color: "blue",
+          descripcion: "El cuerpo no produce suficiente insulina o no la usa eficazmente.",
+          caracteristicas: [
+            "Es el tipo más común (90-95% de los casos)",
+            "Puede prevenirse o retrasarse con estilo de vida saludable",
+            "Generalmente se desarrolla en adultos mayores de 40 años.",
+            "Se puede manejar con dieta, ejercicio y medicamentos."
+          ]
+        },
+        {
+          nombre: "Diabetes Gestacional",
+          color: "green",
+          descripcion: "Se desarrolla durante el embarazo.",
+          caracteristicas: [
+            "Aparece durante el embarazo en mujeres sin diabetes previa.",
+            "Generalmente desaparece después del parto.",
+            "Aumenta el riesgo de complicaciones en el parto.",
+            "Aumenta el riesgo de desarrollar diabetes tipo 2 más tarde"
+          ]
+        }
+      ],
+      resumen: [
+        {
+          tipo: "Tipo 1",
+          porcentaje: "5-10% de casos",
+          descripcion: "Autoinmune, requiere insulina desde el diagnóstico",
+          color: "red"
+        },
+        {
+          tipo: "Tipo 2",
+          porcentaje: "90-95% de casos",
+          descripcion: "Más comunes, relacionados con el estilo de vida",
+          color: "blue"
+        },
+        {
+          tipo: "G.S.",
+          porcentaje: "Durante embarazo",
+          descripcion: "Temporal, pero aumenta riesgo futuro",
+          color: "green"
+        }
+      ]
+    }
+  },
+  factoresRiesgo: {
+    titulo: "Factores de riesgo",
+    descripcion: "Algunos factores aumentan la probabilidad de desarrollar diabetes tipo 2. Conocerlos te ayuda a tomar medidas preventivas.",
+    noModificables: [
+      {
+        titulo: "Edad mayor de 45 años",
+        descripcion: "El riesgo aumenta con la edad"
+      },
+      {
+        titulo: "Antecedentes familiares",
+        descripcion: "Padres o hermanos con diabetes"
+      },
+      {
+        titulo: "Diabetes gestacional previa",
+        descripcion: "Durante el embarazo"
+      }
+    ],
+    modificables: [
+      {
+        titulo: "Sobrepeso u obesidad",
+        descripcion: "Especialmente grasa abdominal"
+      },
+      {
+        titulo: "Sedentarismo",
+        descripcion: "Falta de actividad física regular"
+      },
+      {
+        titulo: "Alimentación poco saludable",
+        descripcion: "Alta en azúcares y grasas"
+      },
+      {
+        titulo: "Presión arterial alta",
+        descripcion: "Hipertensión no controlada"
+      }
+    ],
+    buenasNoticias: "Muchos de estos factores de riesgo pueden modificarse con cambios en el estilo de vida. Una alimentación saludable, actividad física regular y mantener un peso adecuado pueden reducir significativamente el riesgo de desarrollar diabetes tipo 2."
+  },
+  sintomas: {
+    titulo: "Síntomas",
+    descripcion: "Reconocer los síntomas de la diabetes es fundamental para un diagnóstico temprano y tratamiento oportuno.",
+    sintomasComunes: [
+      {
+        titulo: "Sed excesiva (polidipsia)",
+        descripcion: "Necesidad constante de beber agua"
+      },
+      {
+        titulo: "Micción frecuente (poliuria)",
+        descripcion: "Especialmente durante la noche"
+      },
+      {
+        titulo: "Hambre extrema (polifagia)",
+        descripcion: "Incluso después de comer"
+      },
+      {
+        titulo: "Pérdida de peso inexplicable",
+        descripcion: "A pesar de comer más"
+      },
+      {
+        titulo: "Fatiga y debilidad",
+        descripcion: "Cansancio constante sin razón aparente"
+      },
+      {
+        titulo: "Visión borrosa",
+        descripcion: "Cambios en la capacidad visual"
+      },
+      {
+        titulo: "Heridas que cicatrizan lentamente",
+        descripcion: "Cortes o moretones que tardan en sanar"
+      },
+      {
+        titulo: "Infecciones frecuentes",
+        descripcion: "Especialmente en encías, piel o vejiga"
+      }
+    ],
+    importante: "Si experimentas varios de estos síntomas, es importante consultar con un profesional de la salud lo antes posible."
+  },
+  diagnostico: {
+    titulo: "Diagnóstico",
+    descripcion: "El diagnóstico temprano de la diabetes permite iniciar el tratamiento adecuado y prevenir complicaciones.",
+    pruebas: [
+      {
+        nombre: "Glucosa en ayunas",
+        descripcion: "Mide el nivel de azúcar en sangre después de 8 horas de ayuno",
+        valores: "Normal: menos de 100 mg/dL | Prediabetes: 100-125 mg/dL | Diabetes: 126 mg/dL o más"
+      },
+      {
+        nombre: "Hemoglobina A1C",
+        descripcion: "Mide el promedio de azúcar en sangre de los últimos 2-3 meses",
+        valores: "Normal: menos de 5.7% | Prediabetes: 5.7-6.4% | Diabetes: 6.5% o más"
+      },
+      {
+        nombre: "Prueba de tolerancia a la glucosa",
+        descripcion: "Mide la respuesta del cuerpo a una carga de glucosa",
+        valores: "Normal: menos de 140 mg/dL | Prediabetes: 140-199 mg/dL | Diabetes: 200 mg/dL o más"
+      },
+      {
+        nombre: "Glucosa aleatoria",
+        descripcion: "Medición en cualquier momento del día",
+        valores: "Diabetes: 200 mg/dL o más con síntomas"
+      }
+    ]
+  },
+  complicaciones: {
+    titulo: "Complicaciones",
+    descripcion: "La diabetes no controlada puede causar complicaciones graves a largo plazo. El control adecuado puede prevenirlas o retrasarlas.",
+    agudas: [
+      {
+        nombre: "Hipoglucemia",
+        descripcion: "Nivel muy bajo de azúcar en sangre",
+        sintomas: "Temblor, sudoración, confusión, mareos"
+      },
+      {
+        nombre: "Hiperglucemia",
+        descripcion: "Nivel muy alto de azúcar en sangre",
+        sintomas: "Sed excesiva, micción frecuente, visión borrosa"
+      },
+      {
+        nombre: "Cetoacidosis diabética",
+        descripcion: "Complicación grave principalmente en Tipo 1",
+        sintomas: "Náuseas, vómito, dolor abdominal, aliento con olor afrutado"
+      }
+    ],
+    cronicas: [
+      {
+        nombre: "Enfermedad cardiovascular",
+        descripcion: "Mayor riesgo de infarto y accidente cerebrovascular"
+      },
+      {
+        nombre: "Nefropatía diabética",
+        descripcion: "Daño a los riñones que puede llevar a insuficiencia renal"
+      },
+      {
+        nombre: "Retinopatía diabética",
+        descripcion: "Daño a los vasos sanguíneos de los ojos, puede causar ceguera"
+      },
+      {
+        nombre: "Neuropatía diabética",
+        descripcion: "Daño a los nervios, especialmente en pies y manos"
+      },
+      {
+        nombre: "Pie diabético",
+        descripcion: "Úlceras y problemas en los pies que pueden requerir amputación"
+      }
+    ],
+    prevencion: "El control adecuado de la glucosa, presión arterial y colesterol, junto con un estilo de vida saludable, puede prevenir o retrasar estas complicaciones."
+  }
+};
+
+export const apoyoEmocional = {
+  articulos: [
+    {
+      id: 1,
+      titulo: "Vivir con diabetes: El poder de la aceptación",
+      categoria: "Emocional",
+      contenido: "Aceptar el diagnóstico de diabetes es el primer paso para tomar el control de tu salud. Es normal sentir miedo, frustración o negación al principio. Permítete sentir estas emociones, pero recuerda que millones de personas viven vidas plenas con diabetes.",
+      tiempo: "5 min"
+    },
+    {
+      id: 2,
+      titulo: "Manejo del estrés y la ansiedad",
+      categoria: "Emocional",
+      contenido: "El estrés puede afectar tus niveles de glucosa. Aprende técnicas de relajación como respiración profunda, meditación y yoga. Dedica tiempo cada día para cuidar tu salud mental tanto como tu salud física.",
+      tiempo: "4 min"
+    },
+    {
+      id: 3,
+      titulo: "Encontrando paz interior",
+      categoria: "Espiritual",
+      contenido: "La espiritualidad puede ser una fuente de fortaleza en tu camino con la diabetes. Ya sea a través de la oración, meditación, conexión con la naturaleza o tu comunidad de fe, encuentra lo que te da paz y esperanza.",
+      tiempo: "6 min"
+    },
+    {
+      id: 4,
+      titulo: "La importancia del apoyo familiar",
+      categoria: "Emocional",
+      contenido: "Habla abiertamente con tu familia sobre tus necesidades. El apoyo de tus seres queridos es fundamental. No temas pedir ayuda cuando la necesites, y educa a tu familia sobre la diabetes para que puedan apoyarte mejor.",
+      tiempo: "5 min"
+    },
+    {
+      id: 5,
+      titulo: "Gratitud y esperanza en el tratamiento",
+      categoria: "Espiritual",
+      contenido: "Practicar la gratitud puede mejorar tu bienestar emocional. Agradece por los avances médicos, el apoyo que recibes y las pequeñas victorias diarias. La esperanza es un motor poderoso en tu tratamiento.",
+      tiempo: "4 min"
+    },
+    {
+      id: 6,
+      titulo: "Superando el miedo a las complicaciones",
+      categoria: "Emocional",
+      contenido: "Es natural temer las complicaciones, pero recuerda que el control adecuado puede prevenirlas. Enfócate en lo que puedes controlar: tu alimentación, ejercicio, medicación y chequeos regulares.",
+      tiempo: "5 min"
+    }
+  ]
+};
+
+export const tecnicasControl = [
+  {
+    id: 1,
+    titulo: "Monitoreo de glucosa",
+    icono: "Activity",
+    descripcion: "Aprende cómo y cuándo medir tus niveles de glucosa",
+    contenido: "El monitoreo regular de glucosa es fundamental para el control de la diabetes. Aprende a usar tu glucómetro correctamente y registra tus resultados."
+  },
+  {
+    id: 2,
+    titulo: "Alimentación saludable",
+    icono: "Apple",
+    descripcion: "Plan de alimentación balanceado para controlar la diabetes",
+    contenido: "Una alimentación saludable es clave. Enfócate en vegetales, proteínas magras, granos integrales y controla las porciones de carbohidratos."
+  },
+  {
+    id: 3,
+    titulo: "Ejercicio físico",
+    icono: "Heart",
+    descripcion: "Actividad física adecuada para tu condición",
+    contenido: "El ejercicio ayuda a controlar la glucosa y mejora tu salud general. Consulta con tu médico antes de iniciar un programa de ejercicios."
+  },
+  {
+    id: 4,
+    titulo: "Medicación",
+    icono: "Pill",
+    descripcion: "Uso correcto de medicamentos e insulina",
+    contenido: "Toma tus medicamentos según lo prescrito. Si usas insulina, aprende la técnica correcta de inyección y almacenamiento."
+  }
+];
+
+export const juegosEducativos = [
+  {
+    id: 1,
+    titulo: "Quiz de Conocimientos",
+    descripcion: "Pon a prueba lo que has aprendido sobre diabetes",
+    tipo: "quiz",
+    preguntas: [
+      {
+        pregunta: "¿Qué porcentaje de casos de diabetes corresponde al Tipo 2?",
+        opciones: ["5-10%", "50-60%", "90-95%", "100%"],
+        respuestaCorrecta: 2
+      },
+      {
+        pregunta: "¿Cuál de estos es un síntoma común de la diabetes?",
+        opciones: ["Dolor de cabeza", "Sed excesiva", "Fiebre", "Tos"],
+        respuestaCorrecta: 1
+      },
+      {
+        pregunta: "¿Qué hormona regula el azúcar en la sangre?",
+        opciones: ["Adrenalina", "Insulina", "Melatonina", "Serotonina"],
+        respuestaCorrecta: 1
+      }
+    ]
+  },
+  {
+    id: 2,
+    titulo: "Planificador de Comidas",
+    descripcion: "Aprende a planificar comidas saludables",
+    tipo: "planificador"
+  },
+  {
+    id: 3,
+    titulo: "Calculadora de Carbohidratos",
+    descripcion: "Calcula los carbohidratos en tus comidas",
+    tipo: "calculadora"
+  }
+];
