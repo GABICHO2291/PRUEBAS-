@@ -319,6 +319,33 @@ const InformacionDetalles = () => {
                   ))}
                 </div>
 
+                <div className="bg-yellow-50 border-2 border-yellow-400 rounded-xl p-6 mb-8">
+                  <h4 className="font-bold text-gray-900 mb-4 flex items-center gap-2 text-lg">
+                    <AlertCircle className="w-6 h-6 text-yellow-600" />
+                    📌 Importante
+                  </h4>
+                  <ul className="space-y-3">
+                    <li className="flex items-start gap-3">
+                      <span className="text-yellow-600 mt-1 text-xl">•</span>
+                      <span className="text-gray-800">
+                        Si solo una prueba sale alta y no tiene síntomas, debe repetirse para confirmar.
+                      </span>
+                    </li>
+                    <li className="flex items-start gap-3">
+                      <span className="text-yellow-600 mt-1 text-xl">•</span>
+                      <span className="text-gray-800">
+                        Si dos pruebas distintas (como HbA1c y glucosa en ayunas) están altas, se confirma diabetes.
+                      </span>
+                    </li>
+                    <li className="flex items-start gap-3">
+                      <span className="text-yellow-600 mt-1 text-xl">•</span>
+                      <span className="text-gray-800">
+                        Si los resultados no coinciden, se repite la más alta en 1 a 3 meses.
+                      </span>
+                    </li>
+                  </ul>
+                </div>
+
                 <div className="bg-green-50 border-l-4 border-green-600 rounded-r-lg p-6">
                   <h4 className="font-bold text-gray-900 mb-3 flex items-center gap-2">
                     <Activity className="w-5 h-5 text-green-600" />
