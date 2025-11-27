@@ -363,6 +363,58 @@ const InformacionDetalles = () => {
             </Card>
           </TabsContent>
 
+          {/* Prevención */}
+          <TabsContent value="prevencion" className="space-y-8">
+            <Card>
+              <CardContent className="p-8">
+                <div className="text-center mb-8">
+                  <div className="flex justify-center mb-4">
+                    <div className="bg-gradient-to-br from-green-500 to-green-600 p-4 rounded-2xl">
+                      <ShieldCheck className="w-12 h-12 text-white" />
+                    </div>
+                  </div>
+                  <h3 className="text-3xl font-bold text-gray-900 mb-4">
+                    🛡️ {diabetesInfo.prevencion.titulo}
+                  </h3>
+                  <p className="text-lg text-gray-700 max-w-4xl mx-auto">
+                    {diabetesInfo.prevencion.descripcion}
+                  </p>
+                </div>
+
+                <div className="bg-blue-50 border-l-4 border-blue-500 rounded-r-lg p-6 mb-8">
+                  <p className="text-gray-900 font-semibold">
+                    {diabetesInfo.prevencion.introduccion}
+                  </p>
+                </div>
+
+                <div className="space-y-6">
+                  {diabetesInfo.prevencion.consejos.map((consejo, idx) => (
+                    <div key={idx} className="bg-gradient-to-r from-green-50 to-white border-2 border-green-200 rounded-xl p-6">
+                      <h4 className="text-2xl font-bold text-gray-900 mb-4">
+                        {consejo.icono} {idx + 1}. {consejo.titulo}
+                      </h4>
+                      <ul className="space-y-3">
+                        {consejo.puntos.map((punto, pidx) => (
+                          <li key={pidx} className="flex items-start gap-3">
+                            <span className="text-green-600 mt-1 font-bold">•</span>
+                            <span className="text-gray-700">{punto}</span>
+                          </li>
+                        ))}
+                      </ul>
+                    </div>
+                  ))}
+                </div>
+
+                <div className="mt-8 bg-gradient-to-r from-green-500 to-green-600 rounded-xl p-8 text-white text-center">
+                  <h4 className="text-2xl font-bold mb-4">✅ Recuerde:</h4>
+                  <p className="text-xl text-green-50">
+                    {diabetesInfo.prevencion.recuerde}
+                  </p>
+                </div>
+              </CardContent>
+            </Card>
+          </TabsContent>
+
           {/* Complicaciones */}
           <TabsContent value="complicaciones" className="space-y-8">
             <Card>
