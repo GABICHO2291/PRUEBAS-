@@ -190,8 +190,8 @@ const ApoyoEmocional = () => {
               </div>
             </div>
 
-          {/* Chat de apoyo */}
-          <div>
+            {/* Chat de apoyo */}
+            <div>
             <div className="flex items-center gap-3 mb-6">
               <MessageCircle className="w-6 h-6 text-pink-600" />
               <h3 className="text-2xl font-bold text-gray-900">Chat de Apoyo con IA</h3>
