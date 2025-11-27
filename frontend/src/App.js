@@ -21,7 +21,7 @@ function App() {
           <Route path="/informacion/detalles" element={<InformacionDetalles />} />
           <Route path="/apoyo-emocional" element={<ApoyoEmocional />} />
           <Route path="/control" element={<Control />} />
-          <Route path="/tratamiento" element={<Control />} />
+          <Route path="/tratamiento" element={<Tratamiento />} />
           <Route path="/juegos" element={<Juegos />} />
           <Route path="*" element={<Navigate to="/" replace />} />
         </Routes>
