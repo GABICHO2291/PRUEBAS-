@@ -59,7 +59,7 @@ const Control = () => {
             </div>
           </div>
           <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-4">
-            Técnicas de Control y Tratamiento
+            Técnicas de Control
           </h2>
           <p className="text-xl text-gray-600 max-w-3xl mx-auto">
             Aprende las mejores prácticas para controlar tu diabetes y vivir una vida plena y saludable.
