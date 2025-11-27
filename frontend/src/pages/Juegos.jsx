@@ -54,18 +54,20 @@ const Juegos = () => {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
           <div className="flex items-center justify-between">
             <div className="flex items-center gap-3">
-              <div className="bg-blue-600 p-2 rounded-lg">
-                <Shield className="w-6 h-6 text-white" />
-              </div>
+              <img
+                src="https://customer-assets.emergentagent.com/job_shared-diabetes/artifacts/kv7flg0t_image.png"
+                alt="Logo Diabetes HVQ"
+                className="w-12 h-12 object-contain"
+              />
               <div>
                 <h1 className="text-xl font-bold text-gray-900">Atención a la diabetes HVQ</h1>
                 <p className="text-sm text-gray-600">Bienvenido, {sessionStorage.getItem('userName')}</p>
               </div>
             </div>
             <img
-              src="https://hospitalvozandes.com/wp-content/uploads/2023/05/LOGO-VOZANDES-QUITO-COLOR.svg"
+              src="https://customer-assets.emergentagent.com/job_shared-diabetes/artifacts/ecn6sy7l_image.png"
               alt="Hospital Vozandes Quito"
-              className="h-10"
+              className="h-12 object-contain"
             />
           </div>
         </div>
