@@ -9,8 +9,6 @@ import { apoyoEmocional } from '../mock';
 
 const ApoyoEmocional = () => {
   const navigate = useNavigate();
-  const [selectedArticle, setSelectedArticle] = useState(null);
-  const [showArticleDetail, setShowArticleDetail] = useState(false);
   const [showChat, setShowChat] = useState(false);
   const [messages, setMessages] = useState([]);
   const [inputMessage, setInputMessage] = useState('');
