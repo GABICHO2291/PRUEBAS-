@@ -8,6 +8,7 @@ import InformacionDetalles from './pages/InformacionDetalles';
 import ApoyoEmocional from './pages/ApoyoEmocional';
 import Control from './pages/Control';
 import Juegos from './pages/Juegos';
+import Tratamiento from './pages/Tratamiento';
 
 function App() {
   return (
