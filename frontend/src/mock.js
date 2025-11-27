@@ -77,34 +77,54 @@ export const diabetesInfo = {
     descripcion: "Algunos factores aumentan la probabilidad de desarrollar diabetes tipo 2. Conocerlos te ayuda a tomar medidas preventivas.",
     noModificables: [
       {
-        titulo: "Edad mayor de 45 años",
-        descripcion: "El riesgo aumenta con la edad"
+        titulo: "Tener más edad",
+        descripcion: "A mayor edad, más riesgo"
       },
       {
-        titulo: "Antecedentes familiares",
-        descripcion: "Padres o hermanos con diabetes"
+        titulo: "Haber tenido niveles altos de azúcar en el pasado",
+        descripcion: "Como diabetes en el embarazo"
       },
       {
-        titulo: "Diabetes gestacional previa",
-        descripcion: "Durante el embarazo"
+        titulo: "Tener familiares con diabetes",
+        descripcion: "Padres o hermanos"
+      },
+      {
+        titulo: "Ser de origen latinoamericano o afrodescendiente",
+        descripcion: "Grupos étnicos con mayor predisposición"
+      },
+      {
+        titulo: "Usar medicamentos como los corticoides",
+        descripcion: "Por largo tiempo"
       }
     ],
     modificables: [
       {
-        titulo: "Sobrepeso u obesidad",
-        descripcion: "Especialmente grasa abdominal"
+        titulo: "Tener sobrepeso u obesidad",
+        descripcion: "Exceso de peso corporal"
       },
       {
-        titulo: "Sedentarismo",
+        titulo: "No hacer ejercicio o moverse poco",
         descripcion: "Falta de actividad física regular"
       },
       {
-        titulo: "Alimentación poco saludable",
-        descripcion: "Alta en azúcares y grasas"
+        titulo: "Fumar",
+        descripcion: "El tabaco aumenta el riesgo"
       },
       {
-        titulo: "Presión arterial alta",
-        descripcion: "Hipertensión no controlada"
+        titulo: "Tener la presión alta",
+        descripcion: "Hipertensión arterial"
+      },
+      {
+        titulo: "Tener el colesterol alto",
+        descripcion: "Más colesterol \"malo\" y menos \"bueno\""
+      },
+      {
+        titulo: "Comer de forma poco saludable",
+        descripcion: "Alimentación inadecuada"
+      },
+      {
+        titulo: "Tener prediabetes",
+        descripcion: "Azúcar alta, pero no tanto como para ser diabetes"
       }
     ],
     buenasNoticias: "Muchos de estos factores de riesgo pueden modificarse con cambios en el estilo de vida. Una alimentación saludable, actividad física regular y mantener un peso adecuado pueden reducir significativamente el riesgo de desarrollar diabetes tipo 2."
