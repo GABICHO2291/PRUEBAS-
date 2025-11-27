@@ -78,7 +78,7 @@ const Tratamiento = () => {
 
   const handleHbA1cSubmit = () => {
     if (hba1c && !isNaN(parseFloat(hba1c))) {
-      setStep(1);
+      setStep(2);
     }
   };
 
