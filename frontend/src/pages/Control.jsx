@@ -69,10 +69,12 @@ const Control = () => {
         <div className="grid md:grid-cols-2 gap-8">
           {tecnicasControl.map((tecnica) => {
             const Icon = iconMap[tecnica.icono];
+            const isClickable = tecnica.id === 1; // Solo Monitoreo de glucosa es clickeable
             return (
               <Card
                 key={tecnica.id}
-                className="group hover:shadow-2xl transition-all duration-300 border-2 hover:border-green-300"
+                className={`group hover:shadow-2xl transition-all duration-300 border-2 hover:border-green-300 ${isClickable ? 'cursor-pointer' : ''}`}
+                onClick={() => isClickable && navigate('/monitoreo-glucosa')}
               >
                 <CardContent className="p-8">
                   <div className="flex items-start gap-6 mb-6">
@@ -93,6 +95,13 @@ const Control = () => {
                       {tecnica.contenido}
                     </p>
                   </div>
+                  {isClickable && (
+                    <div className="mt-4 text-center">
+                      <span className="text-green-600 font-semibold">
+                        Haz clic para ver más detalles →
+                      </span>
+                    </div>
+                  )}
                 </CardContent>
               </Card>
             );
