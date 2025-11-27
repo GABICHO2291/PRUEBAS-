@@ -10,6 +10,7 @@ import Control from './pages/Control';
 import Juegos from './pages/Juegos';
 import Tratamiento from './pages/Tratamiento';
 import MonitoreoGlucosa from './pages/MonitoreoGlucosa';
+import AlimentacionSaludable from './pages/AlimentacionSaludable';
 
 function App() {
   return (
