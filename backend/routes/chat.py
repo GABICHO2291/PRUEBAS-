@@ -4,15 +4,22 @@ from typing import List
 import os
 from datetime import datetime
 import logging
+from pathlib import Path
+from dotenv import load_dotenv
 from emergentintegrations.llm.chat import LlmChat, UserMessage
 
 from models import ChatMessage, ChatMessageCreate, ChatMessageResponse, ChatHistoryResponse
+
+# Load environment variables
+ROOT_DIR = Path(__file__).parent.parent
+load_dotenv(ROOT_DIR / '.env')
 
 router = APIRouter()
 logger = logging.getLogger(__name__)
 
 # Inicializar la clave de API
 API_KEY = os.environ.get('EMERGENT_LLM_KEY')
+logger.info(f"API Key loaded in chat router: {API_KEY[:20] if API_KEY else 'None'}...")
 
 # Sistema de mensajes para el chat de apoyo emocional
 SYSTEM_MESSAGE = """Eres un asistente empático y compasivo especializado en apoyo emocional para personas con diabetes. 
