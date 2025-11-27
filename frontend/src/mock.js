@@ -239,45 +239,51 @@ export const apoyoEmocional = {
   articulos: [
     {
       id: 1,
-      titulo: "Vivir con diabetes: El poder de la aceptación",
+      titulo: "Aspectos emocionales en el diagnóstico y tratamiento de la diabetes",
       categoria: "Emocional",
-      contenido: "Aceptar el diagnóstico de diabetes es el primer paso para tomar el control de tu salud. Es normal sentir miedo, frustración o negación al principio. Permítete sentir estas emociones, pero recuerda que millones de personas viven vidas plenas con diabetes.",
-      tiempo: "5 min"
+      descripcion: "Guía completa sobre cómo manejar las emociones tras el diagnóstico y durante el tratamiento de la diabetes.",
+      fuente: "Revista Diabetes",
+      pdfUrl: "https://www.revistadiabetes.org/psicologia/aspectos-emocionales-en-el-diagnostico-y-tratamiento-de-la-diabetes/"
     },
     {
       id: 2,
-      titulo: "Manejo del estrés y la ansiedad",
+      titulo: "Guía de intervención psicológica en diabetes",
       categoria: "Emocional",
-      contenido: "El estrés puede afectar tus niveles de glucosa. Aprende técnicas de relajación como respiración profunda, meditación y yoga. Dedica tiempo cada día para cuidar tu salud mental tanto como tu salud física.",
-      tiempo: "4 min"
+      descripcion: "Orientación sobre manejo del estrés, ansiedad y la aceptación de la enfermedad desde la perspectiva psicológica.",
+      fuente: "Colegio de Psicólogos de Castilla y León",
+      pdfUrl: "https://www.copcyl.es/wp-content/uploads/2020/11/Gui%CC%81a-orientativa-sobre-la-intervencio%CC%81n-del-psico%CC%81logo-en-el-a%CC%81mbito-de-diabetes-1.pdf"
     },
     {
       id: 3,
-      titulo: "Encontrando paz interior",
+      titulo: "Relación entre ansiedad y bienestar espiritual en diabetes",
       categoria: "Espiritual",
-      contenido: "La espiritualidad puede ser una fuente de fortaleza en tu camino con la diabetes. Ya sea a través de la oración, meditación, conexión con la naturaleza o tu comunidad de fe, encuentra lo que te da paz y esperanza.",
-      tiempo: "6 min"
+      descripcion: "Estudio sobre cómo el bienestar espiritual contribuye a la autotrascendencia y manejo emocional de la diabetes.",
+      fuente: "Academia.edu",
+      pdfUrl: "https://www.academia.edu/98396044/Relaci%C3%B3n_entre_nivel_de_ansiedad_y_bienestar_espiritual_en_pacientes_con_diabetes_del_hospital_distrital_Vista_Alegre_V%C3%ADctor_Larco_2019"
     },
     {
       id: 4,
-      titulo: "La importancia del apoyo familiar",
+      titulo: "Estrategias de afrontamiento en pacientes con diabetes tipo 2",
       categoria: "Emocional",
-      contenido: "Habla abiertamente con tu familia sobre tus necesidades. El apoyo de tus seres queridos es fundamental. No temas pedir ayuda cuando la necesites, y educa a tu familia sobre la diabetes para que puedan apoyarte mejor.",
-      tiempo: "5 min"
+      descripcion: "Principales estrategias que usan los pacientes para manejar el estrés y emociones relacionadas con la enfermedad.",
+      fuente: "Dialnet",
+      pdfUrl: "https://dialnet.unirioja.es/descarga/articulo/9540928.pdf"
     },
     {
       id: 5,
-      titulo: "Gratitud y esperanza en el tratamiento",
-      categoria: "Espiritual",
-      contenido: "Practicar la gratitud puede mejorar tu bienestar emocional. Agradece por los avances médicos, el apoyo que recibes y las pequeñas victorias diarias. La esperanza es un motor poderoso en tu tratamiento.",
-      tiempo: "4 min"
+      titulo: "Psicología y Diabetes - Guía SED",
+      categoria: "Emocional",
+      descripcion: "Guía completa de la Sociedad Española de Diabetes sobre el apoyo psicológico en el manejo de la diabetes.",
+      fuente: "Sociedad Española de Diabetes",
+      pdfUrl: "https://www.infocop.es/wp-content/uploads/2023/11/psicologia_diabetes_SED-Digital.pdf"
     },
     {
       id: 6,
-      titulo: "Superando el miedo a las complicaciones",
+      titulo: "Ansiedad y depresión en pacientes con diabetes",
       categoria: "Emocional",
-      contenido: "Es natural temer las complicaciones, pero recuerda que el control adecuado puede prevenirlas. Enfócate en lo que puedes controlar: tu alimentación, ejercicio, medicación y chequeos regulares.",
-      tiempo: "5 min"
+      descripcion: "Análisis sobre cómo la ansiedad y depresión afectan la aceptación y control de la diabetes, y estrategias de manejo.",
+      fuente: "SciELO Cuba",
+      pdfUrl: "http://scielo.sld.cu/scielo.php?script=sci_arttext&pid=S1608-89212014000300009"
     }
   ]
 };
