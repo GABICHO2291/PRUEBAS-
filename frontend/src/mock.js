@@ -201,6 +201,49 @@ export const diabetesInfo = {
     ],
     importancia: "Un diagnóstico temprano permite iniciar el tratamiento oportunamente y prevenir complicaciones. Si tienes factores de riesgo, consulta con tu médico sobre la frecuencia con la que debes realizarte estos exámenes."
   },
+  prevencion: {
+    titulo: "¿Cómo prevenir la diabetes tipo 2?",
+    descripcion: "Aunque algunas personas tienen más riesgo de desarrollar diabetes tipo 2, sí es posible prevenirla o retrasar su aparición haciendo algunos cambios en el estilo de vida. Estos cambios también ayudan a sentirse mejor, tener más energía y prevenir otras enfermedades como la hipertensión o los infartos.",
+    introduccion: "Aquí te damos algunos consejos importantes:",
+    consejos: [
+      {
+        icono: "⚖️",
+        titulo: "Mantenga un peso saludable",
+        puntos: [
+          "Si tiene sobrepeso, bajar un poco de peso ya mejora la salud.",
+          "No se trata de hacer dietas extremas, sino de comer mejor y moverse más.",
+          "Un pequeño cambio sostenido puede marcar la diferencia."
+        ]
+      },
+      {
+        icono: "🚶",
+        titulo: "Haga actividad física todos los días",
+        puntos: [
+          "Caminar, bailar, subir escaleras, limpiar la casa o hacer ejercicios suaves: todo cuenta.",
+          "Intente moverse al menos 30 minutos al día, 5 veces por semana.",
+          "Si no puede hacerlo todo seguido, puede dividirlo en 2 o 3 momentos del día."
+        ]
+      },
+      {
+        icono: "🥗",
+        titulo: "Coma saludable",
+        puntos: [
+          "Prefiera una alimentación variada y equilibrada, con frutas, verduras, granos integrales, legumbres, pescado y aceite de oliva.",
+          "Evite los alimentos con mucha azúcar (gaseosas, dulces) y grasas malas (frituras, embutidos, manteca).",
+          "Coma con horarios y mastique bien los alimentos."
+        ]
+      },
+      {
+        icono: "🚭",
+        titulo: "No fume",
+        puntos: [
+          "Fumar aumenta el riesgo de tener diabetes, ataques al corazón y derrames cerebrales.",
+          "Si fuma, trate de dejarlo. Pida ayuda a su médico o familiar para lograrlo."
+        ]
+      }
+    ],
+    recuerde: "Pequeños pasos cada día pueden mejorar su salud y prevenir complicaciones. ¡Usted puede cuidar su bienestar y vivir mejor!"
+  },
   complicaciones: {
     titulo: "Complicaciones de la diabetes",
     descripcion: "La diabetes no controlada puede causar complicaciones graves a largo plazo. Sin embargo, con un buen control de la glucosa, estas complicaciones pueden prevenirse o retrasarse significativamente.",
