@@ -255,7 +255,17 @@ const InformacionDetalles = () => {
                   {diabetesInfo.sintomas.descripcion}
                 </p>
 
-                <div className="grid md:grid-cols-2 gap-6 mb-8">
+                <div className="bg-yellow-50 border-l-4 border-yellow-500 rounded-r-lg p-6 mb-8">
+                  <h4 className="font-bold text-gray-900 mb-2 flex items-center gap-2">
+                    <AlertCircle className="w-5 h-5 text-yellow-600" />
+                    Importante
+                  </h4>
+                  <p className="text-gray-700">
+                    {diabetesInfo.sintomas.importante}
+                  </p>
+                </div>
+
+                <div className="grid md:grid-cols-3 gap-6 mb-8">
                   {diabetesInfo.sintomas.sintomasComunes.map((sintoma, idx) => (
                     <div key={idx} className="bg-blue-50 rounded-xl p-5 border-2 border-blue-100">
                       <h4 className="font-bold text-gray-900 mb-2 flex items-center gap-2">
@@ -268,8 +278,11 @@ const InformacionDetalles = () => {
                 </div>
 
                 <div className="bg-red-50 border-l-4 border-red-600 rounded-r-lg p-6">
-                  <p className="text-gray-900 font-semibold">
-                    {diabetesInfo.sintomas.importante}
+                  <h4 className="font-bold text-gray-900 mb-3">
+                    {diabetesInfo.sintomas.preguntaFinal}
+                  </h4>
+                  <p className="text-gray-700">
+                    {diabetesInfo.sintomas.mensajeFinal}
                   </p>
                 </div>
               </CardContent>
