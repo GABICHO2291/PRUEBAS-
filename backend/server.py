@@ -50,12 +50,12 @@ async def get_status_checks():
 
 # Rutas del chat
 @api_router.post("/chat/send")
-async def send_chat(request: chat.ChatRequest, database=Depends(get_db)):
-    return await chat.send_chat_message(request, database)
+async def send_chat(request: chat.ChatRequest):
+    return await chat.send_chat_message(request, db)
 
 @api_router.get("/chat/history/{session_id}")
-async def get_history(session_id: str, database=Depends(get_db)):
-    return await chat.get_chat_history(session_id, database)
+async def get_history(session_id: str):
+    return await chat.get_chat_history(session_id, db)
 
 # Include the router in the main app
 app.include_router(api_router)
