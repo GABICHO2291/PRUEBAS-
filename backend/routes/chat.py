@@ -99,7 +99,7 @@ async def send_chat_message(request: ChatRequest, db=None):
 async def get_chat_history(session_id: str, db=None):
     """Obtener el historial de chat de una sesión"""
     try:
-        if not db:
+        if db is None:
             return ChatHistoryResponse(messages=[])
             
         # Buscar mensajes de la sesión
