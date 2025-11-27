@@ -23,9 +23,11 @@ const Welcome = () => {
         {/* Left side - Form */}
         <div className="bg-white rounded-3xl shadow-2xl p-8 md:p-12">
           <div className="flex items-center gap-3 mb-8">
-            <div className="bg-blue-600 p-3 rounded-xl">
-              <Shield className="w-8 h-8 text-white" />
-            </div>
+            <img
+              src="https://customer-assets.emergentagent.com/job_shared-diabetes/artifacts/kv7flg0t_image.png"
+              alt="Logo Diabetes HVQ"
+              className="w-16 h-16 object-contain"
+            />
             <div>
               <h1 className="text-2xl font-bold text-gray-900">Atención a la diabetes HVQ</h1>
               <p className="text-gray-600 text-sm">Tu compañero de salud personal.</p>
