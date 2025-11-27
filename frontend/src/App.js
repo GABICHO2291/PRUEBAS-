@@ -9,6 +9,7 @@ import ApoyoEmocional from './pages/ApoyoEmocional';
 import Control from './pages/Control';
 import Juegos from './pages/Juegos';
 import Tratamiento from './pages/Tratamiento';
+import MonitoreoGlucosa from './pages/MonitoreoGlucosa';
 
 function App() {
   return (
