@@ -97,10 +97,11 @@ const Tratamiento = () => {
 
   const handleGeneratePlan = () => {
     const plan = {
-      medications: selectedOptions.includes('medicamento') ? ['Sitagliptina junto con Metformina'] : [],
+      medications: selectedOptions.includes('medicamento') ? ['Ponte en contacto con tu médico para decidir la mejor opción de medicamento según tu caso particular'] : [],
       lifestyle: selectedOptions.includes('alimentacion') ? ['Seguir plan de alimentación balanceada', 'Ejercicio 30 min al día'] : [],
       education: selectedOptions.includes('aprender') ? ['Ver video: ¿Qué comer para controlar la glucosa?', 'Aprender sobre aplicación de insulina'] : [],
-      followUp: 'Seguimiento en 30 días'
+      followUp: 'Seguimiento en 30 días',
+      needsAppointment: selectedOptions.includes('consultar')
     };
     setTreatmentPlan(plan);
     setStep(4);
