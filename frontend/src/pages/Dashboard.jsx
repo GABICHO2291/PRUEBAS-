@@ -96,9 +96,14 @@ const Dashboard = () => {
           <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-4">
             Cuida tu salud con inteligencia
           </h2>
-          <p className="text-xl text-gray-600 max-w-3xl mx-auto">
+          <p className="text-xl text-gray-600 max-w-3xl mx-auto mb-6">
             Información completa y educación sobre diabetes para un mejor control de tu salud.
           </p>
+          <div className="bg-blue-50 border-l-4 border-blue-600 rounded-r-xl p-6 max-w-4xl mx-auto">
+            <p className="text-gray-700 text-base leading-relaxed">
+              Esta aplicación le ayudará a entender mejor la diabetes y a tomar decisiones junto a su médico. Aquí podrá conocer las distintas opciones de tratamiento, sus beneficios y posibles efectos. También podrá reflexionar sobre su salud y conversar con su familia o su doctor para elegir lo mejor para usted.
+            </p>
+          </div>
         </div>
 
         {/* Menu cards */}
