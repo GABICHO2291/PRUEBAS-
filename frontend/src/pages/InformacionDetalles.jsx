@@ -341,46 +341,55 @@ const InformacionDetalles = () => {
                   {diabetesInfo.complicaciones.descripcion}
                 </p>
 
-                <div className="mb-8">
-                  <h4 className="text-2xl font-bold text-gray-900 mb-6">Complicaciones Agudas</h4>
-                  <div className="grid md:grid-cols-3 gap-6">
-                    {diabetesInfo.complicaciones.agudas.map((comp, idx) => (
-                      <div key={idx} className="bg-red-50 border-2 border-red-200 rounded-xl p-6">
-                        <h5 className="font-bold text-gray-900 mb-3 flex items-center gap-2">
-                          <AlertCircle className="w-5 h-5 text-red-600" />
-                          {comp.nombre}
-                        </h5>
-                        <p className="text-gray-700 text-sm mb-3">{comp.descripcion}</p>
-                        <div className="bg-white rounded-lg p-3 border border-red-200">
-                          <p className="text-xs text-gray-800">
-                            <span className="font-semibold">Síntomas:</span> {comp.sintomas}
-                          </p>
-                        </div>
-                      </div>
-                    ))}
-                  </div>
-                </div>
-
-                <div className="mb-8">
-                  <h4 className="text-2xl font-bold text-gray-900 mb-6">Complicaciones Crónicas</h4>
-                  <div className="grid md:grid-cols-2 gap-6">
-                    {diabetesInfo.complicaciones.cronicas.map((comp, idx) => (
-                      <div key={idx} className="bg-orange-50 border-2 border-orange-200 rounded-xl p-6">
-                        <h5 className="font-bold text-gray-900 mb-2 flex items-center gap-2">
-                          <AlertCircle className="w-5 h-5 text-orange-600" />
-                          {comp.nombre}
-                        </h5>
-                        <p className="text-gray-700 text-sm">{comp.descripcion}</p>
-                      </div>
-                    ))}
-                  </div>
-                </div>
-
-                <div className="bg-green-50 border-l-4 border-green-600 rounded-r-lg p-6">
-                  <h4 className="font-bold text-gray-900 mb-3 text-lg">Prevención</h4>
+                <div className="bg-green-50 border-l-4 border-green-600 rounded-r-lg p-6 mb-8">
+                  <h4 className="font-bold text-gray-900 mb-3 text-lg flex items-center gap-2">
+                    <Activity className="w-5 h-5 text-green-600" />
+                    {diabetesInfo.complicaciones.mensajePrevencion}
+                  </h4>
                   <p className="text-gray-700">
-                    {diabetesInfo.complicaciones.prevencion}
+                    {diabetesInfo.complicaciones.textoPrevencion}
                   </p>
+                </div>
+
+                <div className="mb-8">
+                  <h4 className="text-2xl font-bold text-gray-900 mb-6">Complicaciones a largo plazo</h4>
+                  <div className="space-y-6">
+                    {diabetesInfo.complicaciones.cronicas.map((comp, idx) => {
+                      const colors = [
+                        'border-red-200 bg-red-50',
+                        'border-orange-200 bg-orange-50',
+                        'border-yellow-200 bg-yellow-50',
+                        'border-green-200 bg-green-50',
+                        'border-blue-200 bg-blue-50',
+                        'border-purple-200 bg-purple-50',
+                        'border-pink-200 bg-pink-50'
+                      ];
+                      return (
+                        <div key={idx} className={`${colors[idx % colors.length]} border-l-4 rounded-r-xl p-6`}>
+                          <h5 className="text-xl font-bold text-gray-900 mb-2">
+                            {comp.nombre}
+                          </h5>
+                          <p className="text-gray-700 mb-2">{comp.descripcion}</p>
+                          <p className="text-gray-600 text-sm">{comp.detalles}</p>
+                        </div>
+                      );
+                    })}
+                  </div>
+                </div>
+
+                <div className="bg-green-50 border-2 border-green-200 rounded-xl p-8">
+                  <h4 className="text-2xl font-bold text-gray-900 mb-6 flex items-center gap-2">
+                    <Activity className="w-6 h-6 text-green-600" />
+                    {diabetesInfo.complicaciones.comoPrevenirTitulo}
+                  </h4>
+                  <ul className="space-y-3">
+                    {diabetesInfo.complicaciones.comoPrevenir.map((item, idx) => (
+                      <li key={idx} className="flex items-start gap-3">
+                        <span className="text-green-600 mt-1">•</span>
+                        <span className="text-gray-700">{item}</span>
+                      </li>
+                    ))}
+                  </ul>
                 </div>
               </CardContent>
             </Card>
