@@ -35,20 +35,52 @@ const ApoyoEmocional = () => {
     };
 
     setMessages(prev => [...prev, userMessage]);
+    const messageText = inputMessage;
     setInputMessage('');
     setIsTyping(true);
 
-    // Simulación de respuesta de IA (esto se conectará al backend)
-    setTimeout(() => {
+    try {
+      // Generar session_id único basado en el usuario
+      const userName = sessionStorage.getItem('userName') || 'anonymous';
+      const sessionId = `${userName}-${Date.now()}`;
+
+      const BACKEND_URL = process.env.REACT_APP_BACKEND_URL;
+      const response = await fetch(`${BACKEND_URL}/api/chat/send`, {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+        },
+        body: JSON.stringify({
+          session_id: sessionId,
+          message: messageText
+        })
+      });
+
+      if (!response.ok) {
+        throw new Error('Error al enviar mensaje');
+      }
+
+      const data = await response.json();
+      
       const aiMessage = {
         id: Date.now() + 1,
-        text: 'Estoy aquí para apoyarte. Esta es una respuesta simulada. Próximamente conectaré con IA real.',
+        text: data.message,
         sender: 'ai',
         timestamp: new Date().toLocaleTimeString('es-ES', { hour: '2-digit', minute: '2-digit' })
       };
       setMessages(prev => [...prev, aiMessage]);
+    } catch (error) {
+      console.error('Error:', error);
+      const errorMessage = {
+        id: Date.now() + 1,
+        text: 'Lo siento, hubo un error al procesar tu mensaje. Por favor, inténtalo de nuevo.',
+        sender: 'ai',
+        timestamp: new Date().toLocaleTimeString('es-ES', { hour: '2-digit', minute: '2-digit' })
+      };
+      setMessages(prev => [...prev, errorMessage]);
+    } finally {
       setIsTyping(false);
-    }, 1500);
+    }
   };
 
   const handleStartChat = () => {
