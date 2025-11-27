@@ -303,81 +303,8 @@ const ApoyoEmocional = () => {
                 </CardContent>
               </Card>
             )}
-            </div>
           </div>
-        ) : (
-          /* Vista de detalle del artículo */
-          <div className="max-w-4xl mx-auto">
-            <Button
-              variant="ghost"
-              onClick={() => {
-                setShowArticleDetail(false);
-                setSelectedArticle(null);
-              }}
-              className="mb-6 text-pink-600 hover:text-pink-700 hover:bg-pink-50"
-            >
-              <ArrowLeft className="w-4 h-4 mr-2" />
-              Volver a artículos
-            </Button>
-
-            <Card className="border-2 border-pink-200">
-              <CardContent className="p-10">
-                <div className="mb-6">
-                  <span className={`inline-block px-4 py-2 rounded-full text-sm font-semibold mb-4 ${
-                    selectedArticle?.categoria === 'Emocional'
-                      ? 'bg-pink-100 text-pink-700'
-                      : 'bg-purple-100 text-purple-700'
-                  }`}>
-                    {selectedArticle?.categoria}
-                  </span>
-                  <h2 className="text-4xl font-bold text-gray-900 mb-4">
-                    {selectedArticle?.titulo}
-                  </h2>
-                  <div className="flex items-center gap-2 text-gray-500">
-                    <Heart className="w-5 h-5 text-pink-500" />
-                    <span className="text-sm">Lectura: {selectedArticle?.tiempo}</span>
-                  </div>
-                </div>
-
-                <div className="prose prose-lg max-w-none">
-                  <p className="text-gray-700 leading-relaxed text-lg">
-                    {selectedArticle?.contenido}
-                  </p>
-                </div>
-
-                <div className="mt-8 pt-8 border-t border-gray-200">
-                  <div className="bg-pink-50 rounded-xl p-6">
-                    <h4 className="font-bold text-gray-900 mb-3 flex items-center gap-2">
-                      <Heart className="w-5 h-5 text-pink-600" />
-                      ¿Necesitas más apoyo?
-                    </h4>
-                    <p className="text-gray-700 mb-4">
-                      Si necesitas hablar con alguien o tienes preguntas, nuestro chat de IA está disponible para ayudarte.
-                    </p>
-                    <Button
-                      onClick={() => {
-                        setShowArticleDetail(false);
-                        setShowChat(true);
-                        if (messages.length === 0) {
-                          const welcomeMessage = {
-                            id: Date.now(),
-                            text: '¡Hola! Soy tu asistente de apoyo emocional. Estoy aquí para escucharte y ayudarte. ¿Cómo te sientes hoy?',
-                            sender: 'ai',
-                            timestamp: new Date().toLocaleTimeString('es-ES', { hour: '2-digit', minute: '2-digit' })
-                          };
-                          setMessages([welcomeMessage]);
-                        }
-                      }}
-                      className="bg-gradient-to-r from-pink-500 to-rose-600 hover:from-pink-600 hover:to-rose-700 text-white"
-                    >
-                      Ir al Chat de Apoyo
-                    </Button>
-                  </div>
-                </div>
-              </CardContent>
-            </Card>
-          </div>
-        )}
+        </div>
       </main>
     </div>
   );
