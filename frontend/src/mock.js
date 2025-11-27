@@ -182,48 +182,56 @@ export const diabetesInfo = {
     importancia: "Un diagnóstico temprano permite iniciar el tratamiento oportunamente y prevenir complicaciones. Si tienes factores de riesgo, consulta con tu médico sobre la frecuencia con la que debes realizarte estos exámenes."
   },
   complicaciones: {
-    titulo: "Complicaciones",
-    descripcion: "La diabetes no controlada puede causar complicaciones graves a largo plazo. El control adecuado puede prevenirlas o retrasarlas.",
-    agudas: [
-      {
-        nombre: "Hipoglucemia",
-        descripcion: "Nivel muy bajo de azúcar en sangre",
-        sintomas: "Temblor, sudoración, confusión, mareos"
-      },
-      {
-        nombre: "Hiperglucemia",
-        descripcion: "Nivel muy alto de azúcar en sangre",
-        sintomas: "Sed excesiva, micción frecuente, visión borrosa"
-      },
-      {
-        nombre: "Cetoacidosis diabética",
-        descripcion: "Complicación grave principalmente en Tipo 1",
-        sintomas: "Náuseas, vómito, dolor abdominal, aliento con olor afrutado"
-      }
-    ],
+    titulo: "Complicaciones de la diabetes",
+    descripcion: "La diabetes no controlada puede causar complicaciones graves a largo plazo. Sin embargo, con un buen control de la glucosa, estas complicaciones pueden prevenirse o retrasarse significativamente.",
+    mensajePrevencion: "Prevención es clave",
+    textoPrevencion: "La mayoría de las complicaciones de la diabetes se pueden prevenir manteniendo un buen control de los niveles de glucosa, presión arterial y colesterol, junto con un estilo de vida saludable.",
     cronicas: [
       {
-        nombre: "Enfermedad cardiovascular",
-        descripcion: "Mayor riesgo de infarto y accidente cerebrovascular"
+        nombre: "Enfermedades cardiovasculares",
+        descripcion: "La diabetes aumenta significativamente el riesgo de problemas cardíacos y accidentes cerebrovasculares.",
+        detalles: "Incluye enfermedad coronaria, ataque cardíaco, estrechamiento de arterias e hipertensión."
       },
       {
-        nombre: "Nefropatía diabética",
-        descripcion: "Daño a los riñones que puede llevar a insuficiencia renal"
+        nombre: "Daño renal (nefropatía)",
+        descripcion: "La diabetes puede dañar los riñones y llevar a insuficiencia renal.",
+        detalles: "Puede requerir diálisis o trasplante de riñón en casos graves."
       },
       {
-        nombre: "Retinopatía diabética",
-        descripcion: "Daño a los vasos sanguíneos de los ojos, puede causar ceguera"
+        nombre: "Daño ocular (retinopatía)",
+        descripcion: "Puede dañar los vasos sanguíneos de la retina y causar ceguera.",
+        detalles: "También aumenta el riesgo de cataratas y glaucoma."
       },
       {
-        nombre: "Neuropatía diabética",
-        descripcion: "Daño a los nervios, especialmente en pies y manos"
+        nombre: "Daño nervioso (neuropatía)",
+        descripcion: "El exceso de azúcar puede dañar los nervios en todo el cuerpo.",
+        detalles: "Causa hormigueo, entumecimiento, dolor o pérdida de sensibilidad, especialmente en pies y manos."
       },
       {
-        nombre: "Pie diabético",
-        descripcion: "Úlceras y problemas en los pies que pueden requerir amputación"
+        nombre: "Problemas en los pies",
+        descripcion: "El daño nervioso y mala circulación aumentan el riesgo de complicaciones en los pies.",
+        detalles: "Las heridas pueden infectarse gravemente y, en casos severos, requerir amputación."
+      },
+      {
+        nombre: "Problemas en la piel",
+        descripcion: "Mayor susceptibilidad a infecciones bacterianas y fúngicas de la piel.",
+        detalles: "Cicatrización lenta de heridas y otros problemas dermatológicos."
+      },
+      {
+        nombre: "Problemas de audición",
+        descripcion: "Los problemas auditivos son más comunes en personas con diabetes.",
+        detalles: "El daño en los vasos sanguíneos y nervios del oído interno puede causar pérdida auditiva."
       }
     ],
-    prevencion: "El control adecuado de la glucosa, presión arterial y colesterol, junto con un estilo de vida saludable, puede prevenir o retrasar estas complicaciones."
+    comoPrevenirTitulo: "Cómo prevenir complicaciones",
+    comoPrevenir: [
+      "Mantener los niveles de glucosa en sangre dentro del rango objetivo",
+      "Controlar la presión arterial y el colesterol",
+      "Realizar chequeos médicos regulares",
+      "Mantener un estilo de vida saludable con dieta balanceada y ejercicio",
+      "No fumar y limitar el consumo de alcohol",
+      "Cuidar diariamente los pies y la piel"
+    ]
   }
 };
 
