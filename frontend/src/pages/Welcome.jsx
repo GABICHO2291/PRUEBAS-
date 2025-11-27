@@ -22,11 +22,11 @@ const Welcome = () => {
       <div className="w-full max-w-6xl grid md:grid-cols-2 gap-8 items-center">
         {/* Left side - Form */}
         <div className="bg-white rounded-3xl shadow-2xl p-8 md:p-12">
-          <div className="flex items-center gap-3 mb-8">
+          <div className="flex items-center gap-4 mb-8">
             <img
               src="https://customer-assets.emergentagent.com/job_shared-diabetes/artifacts/bws3kpgv_image.png"
               alt="Logo Diabetes Care HVQ"
-              className="w-16 h-16 object-contain"
+              className="w-24 h-24 object-contain"
             />
             <div>
               <h1 className="text-2xl font-bold text-gray-900">Diabetes Care HVQ</h1>
