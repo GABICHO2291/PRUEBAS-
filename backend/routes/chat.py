@@ -69,7 +69,7 @@ async def send_chat_message(request: ChatRequest, db=None):
         response_text = await chat.send_message(user_message)
         
         # Guardar mensaje del usuario en la base de datos
-        if db:
+        if db is not None:
             user_chat_message = ChatMessage(
                 session_id=request.session_id,
                 text=request.message,
