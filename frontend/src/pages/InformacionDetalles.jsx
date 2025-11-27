@@ -300,7 +300,7 @@ const InformacionDetalles = () => {
                   {diabetesInfo.diagnostico.descripcion}
                 </p>
 
-                <div className="space-y-6">
+                <div className="space-y-6 mb-8">
                   {diabetesInfo.diagnostico.pruebas.map((prueba, idx) => (
                     <div key={idx} className="bg-gradient-to-r from-blue-50 to-white border-2 border-blue-100 rounded-xl p-6">
                       <h4 className="text-xl font-bold text-gray-900 mb-3 flex items-center gap-2">
@@ -309,12 +309,22 @@ const InformacionDetalles = () => {
                       </h4>
                       <p className="text-gray-700 mb-4">{prueba.descripcion}</p>
                       <div className="bg-white rounded-lg p-4 border border-blue-200">
-                        <p className="text-sm text-gray-800">
-                          <span className="font-semibold">Valores:</span> {prueba.valores}
-                        </p>
+                        <div className="text-sm text-gray-800 whitespace-pre-line">
+                          {prueba.valores}
+                        </div>
                       </div>
                     </div>
                   ))}
+                </div>
+
+                <div className="bg-green-50 border-l-4 border-green-600 rounded-r-lg p-6">
+                  <h4 className="font-bold text-gray-900 mb-3 flex items-center gap-2">
+                    <Activity className="w-5 h-5 text-green-600" />
+                    Importancia del diagnóstico temprano
+                  </h4>
+                  <p className="text-gray-700">
+                    {diabetesInfo.diagnostico.importancia}
+                  </p>
                 </div>
               </CardContent>
             </Card>
