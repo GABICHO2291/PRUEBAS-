@@ -449,6 +449,22 @@ const Tratamiento = () => {
                 </div>
 
                 <div className="space-y-6">
+                  {treatmentPlan.needsAppointment && (
+                    <div className="bg-gradient-to-r from-blue-500 to-blue-600 rounded-xl p-8 text-white text-center">
+                      <h4 className="font-bold text-2xl mb-4">👨‍⚕️ Consulta con tu Médico</h4>
+                      <p className="text-blue-100 mb-6 text-lg">
+                        Has decidido hablar con tu médico antes de tomar una decisión. Agenda tu cita para recibir orientación personalizada.
+                      </p>
+                      <Button
+                        size="lg"
+                        className="bg-white text-blue-600 hover:bg-blue-50 text-lg px-8 py-6 shadow-lg"
+                        onClick={() => window.open('https://hospitalvozandes.com/citas-medicas/', '_blank')}
+                      >
+                        📅 Agendar Cita Médica
+                      </Button>
+                    </div>
+                  )}
+
                   {treatmentPlan.medications.length > 0 && (
                     <div className="bg-blue-50 border-l-4 border-blue-500 rounded-r-xl p-6">
                       <h4 className="font-bold text-gray-900 mb-3">💊 Medicamentos</h4>
@@ -465,6 +481,17 @@ const Tratamiento = () => {
                       <h4 className="font-bold text-gray-900 mb-3">❤️ Cambios de Estilo de Vida</h4>
                       <ul className="space-y-2">
                         {treatmentPlan.lifestyle.map((item, idx) => (
+                          <li key={idx} className="text-gray-700">• {item}</li>
+                        ))}
+                      </ul>
+                    </div>
+                  )}
+
+                  {treatmentPlan.education && treatmentPlan.education.length > 0 && (
+                    <div className="bg-purple-50 border-l-4 border-purple-500 rounded-r-xl p-6">
+                      <h4 className="font-bold text-gray-900 mb-3">📚 Educación y Recursos</h4>
+                      <ul className="space-y-2">
+                        {treatmentPlan.education.map((item, idx) => (
                           <li key={idx} className="text-gray-700">• {item}</li>
                         ))}
                       </ul>
