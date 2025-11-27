@@ -168,7 +168,15 @@ const Tratamiento = () => {
       <main className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
         <Button
           variant="ghost"
-          onClick={() => step > 0 ? setStep(step - 1) : navigate('/dashboard')}
+          onClick={() => {
+            if (step === 2) {
+              setStep(0);
+            } else if (step > 0) {
+              setStep(step - 1);
+            } else {
+              navigate('/dashboard');
+            }
+          }}
           className="mb-8 text-teal-600 hover:text-teal-700 hover:bg-teal-50"
         >
           <ArrowLeft className="w-4 h-4 mr-2" />
