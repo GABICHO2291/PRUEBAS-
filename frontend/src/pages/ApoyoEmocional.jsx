@@ -146,47 +146,46 @@ const ApoyoEmocional = () => {
           </p>
         </div>
 
-        {!showArticleDetail ? (
-          <div className="grid lg:grid-cols-2 gap-8">
-            {/* Artículos y recursos */}
-            <div>
-              <div className="flex items-center gap-3 mb-6">
-                <BookOpen className="w-6 h-6 text-pink-600" />
-                <h3 className="text-2xl font-bold text-gray-900">Artículos y Recursos</h3>
-              </div>
-
-              <div className="space-y-4">
-                {apoyoEmocional.articulos.map((articulo) => (
-                  <Card
-                    key={articulo.id}
-                    className="cursor-pointer transition-all duration-300 border-2 hover:shadow-lg hover:border-pink-300 border-gray-200"
-                    onClick={() => {
-                      setSelectedArticle(articulo);
-                      setShowArticleDetail(true);
-                    }}
-                  >
-                    <CardContent className="p-6">
-                      <div className="flex items-start justify-between mb-3">
-                        <div className="flex-1">
-                          <span className={`inline-block px-3 py-1 rounded-full text-xs font-semibold mb-2 ${
-                            articulo.categoria === 'Emocional'
-                              ? 'bg-pink-100 text-pink-700'
-                              : 'bg-purple-100 text-purple-700'
-                          }`}>
-                            {articulo.categoria}
-                          </span>
-                          <h4 className="text-lg font-bold text-gray-900">{articulo.titulo}</h4>
-                        </div>
-                        <span className="text-sm text-gray-500">{articulo.tiempo}</span>
-                      </div>
-                      <p className="text-gray-600 text-sm line-clamp-2">
-                        {articulo.contenido}
-                      </p>
-                    </CardContent>
-                  </Card>
-                ))}
-              </div>
+        <div className="grid lg:grid-cols-2 gap-8">
+          {/* Artículos y recursos */}
+          <div>
+            <div className="flex items-center gap-3 mb-6">
+              <BookOpen className="w-6 h-6 text-pink-600" />
+              <h3 className="text-2xl font-bold text-gray-900">Artículos y Recursos</h3>
             </div>
+
+            <div className="space-y-4">
+              {apoyoEmocional.articulos.map((articulo) => (
+                <Card
+                  key={articulo.id}
+                  className="cursor-pointer transition-all duration-300 border-2 hover:shadow-lg hover:border-pink-300 border-gray-200"
+                  onClick={() => window.open(articulo.pdfUrl, '_blank')}
+                >
+                  <CardContent className="p-6">
+                    <div className="flex items-start justify-between mb-3">
+                      <div className="flex-1">
+                        <span className={`inline-block px-3 py-1 rounded-full text-xs font-semibold mb-2 ${
+                          articulo.categoria === 'Emocional'
+                            ? 'bg-pink-100 text-pink-700'
+                            : 'bg-purple-100 text-purple-700'
+                        }`}>
+                          {articulo.categoria}
+                        </span>
+                        <h4 className="text-lg font-bold text-gray-900 mb-2">{articulo.titulo}</h4>
+                        <p className="text-gray-600 text-sm mb-2">
+                          {articulo.descripcion}
+                        </p>
+                        <p className="text-xs text-gray-500 flex items-center gap-1">
+                          <BookOpen className="w-3 h-3" />
+                          Fuente: {articulo.fuente}
+                        </p>
+                      </div>
+                    </div>
+                  </CardContent>
+                </Card>
+              ))}
+            </div>
+          </div>
 
             {/* Chat de apoyo */}
             <div>
