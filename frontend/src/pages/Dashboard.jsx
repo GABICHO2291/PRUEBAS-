@@ -31,6 +31,13 @@ const Dashboard = () => {
       path: '/informacion'
     },
     {
+      title: 'Árbol de Decisiones Compartidas',
+      icon: Activity,
+      description: 'Decide tu tratamiento junto con tu médico',
+      gradient: 'from-teal-500 to-cyan-600',
+      path: '/tratamiento'
+    },
+    {
       title: 'Técnicas de control y tratamiento',
       icon: Activity,
       description: 'Aprende a controlar y monitorear tu diabetes',
