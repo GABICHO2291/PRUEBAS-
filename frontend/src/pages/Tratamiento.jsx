@@ -340,7 +340,7 @@ const Tratamiento = () => {
                       <tr className="hover:bg-green-50">
                         <td className="border border-gray-300 p-4 font-semibold">🥗 Cambios en alimentación y ejercicio</td>
                         <td className="border border-gray-300 p-4">Mejora HbA1c, peso, presión</td>
-                        <td className="border border-gray-300 p-4">Requiere compromiso</td>
+                        <td className="border border-gray-300 p-4">Requiere compromiso personal</td>
                         <td className="border border-gray-300 p-4">
                           <span className="bg-green-100 text-green-700 px-3 py-1 rounded-full text-sm font-semibold">
                             ADA 2025 Fuerte
@@ -354,6 +354,16 @@ const Tratamiento = () => {
                         <td className="border border-gray-300 p-4">
                           <span className="bg-green-100 text-green-700 px-3 py-1 rounded-full text-sm font-semibold">
                             ADA 2025 Fuerte
+                          </span>
+                        </td>
+                      </tr>
+                      <tr className="hover:bg-yellow-50">
+                        <td className="border border-gray-300 p-4 font-semibold">⏳ Esperar 3 meses con cambios</td>
+                        <td className="border border-gray-300 p-4">Menos intervencionista</td>
+                        <td className="border border-gray-300 p-4">Riesgo de complicaciones si no hay mejora</td>
+                        <td className="border border-gray-300 p-4">
+                          <span className="bg-yellow-100 text-yellow-700 px-3 py-1 rounded-full text-sm font-semibold">
+                            Bajo
                           </span>
                         </td>
                       </tr>
