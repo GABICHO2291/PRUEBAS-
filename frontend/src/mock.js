@@ -155,30 +155,31 @@ export const diabetesInfo = {
     mensajeFinal: "Si experimentas varios de estos síntomas, especialmente sed excesiva, micción frecuente y fatiga, consulta a tu médico lo antes posible. Un diagnóstico temprano es fundamental para un tratamiento efectivo."
   },
   diagnostico: {
-    titulo: "Diagnóstico",
-    descripcion: "El diagnóstico temprano de la diabetes permite iniciar el tratamiento adecuado y prevenir complicaciones.",
+    titulo: "Diagnóstico de la diabetes",
+    descripcion: "El diagnóstico de diabetes se realiza mediante análisis de sangre específicos. Estos exámenes miden los niveles de glucosa en la sangre.",
     pruebas: [
       {
         nombre: "Glucosa en ayunas",
-        descripcion: "Mide el nivel de azúcar en sangre después de 8 horas de ayuno",
-        valores: "Normal: menos de 100 mg/dL | Prediabetes: 100-125 mg/dL | Diabetes: 126 mg/dL o más"
+        descripcion: "Mide el nivel de azúcar en sangre después de no comer durante al menos 8 horas.",
+        valores: "Normal: Menos de 100 mg/dL\nPrediabetes: 100-125 mg/dL\nDiabetes: 126 mg/dL o más"
       },
       {
         nombre: "Hemoglobina A1C",
-        descripcion: "Mide el promedio de azúcar en sangre de los últimos 2-3 meses",
-        valores: "Normal: menos de 5.7% | Prediabetes: 5.7-6.4% | Diabetes: 6.5% o más"
+        descripcion: "Mide el promedio de azúcar en sangre durante los últimos 2-3 meses.",
+        valores: "Normal: Menos de 5.7%\nPrediabetes: 5.7% - 6.4%\nDiabetes: 6.5% o más"
       },
       {
-        nombre: "Prueba de tolerancia a la glucosa",
-        descripcion: "Mide la respuesta del cuerpo a una carga de glucosa",
-        valores: "Normal: menos de 140 mg/dL | Prediabetes: 140-199 mg/dL | Diabetes: 200 mg/dL o más"
+        nombre: "Prueba de tolerancia oral",
+        descripcion: "Mide la respuesta del cuerpo a una bebida con glucosa después de ayunar.",
+        valores: "Normal: Menos de 140 mg/dL\nPrediabetes: 140-199 mg/dL\nDiabetes: 200 mg/dL o más"
       },
       {
         nombre: "Glucosa aleatoria",
-        descripcion: "Medición en cualquier momento del día",
-        valores: "Diabetes: 200 mg/dL o más con síntomas"
+        descripcion: "Prueba realizada en cualquier momento del día, sin considerar el ayuno.",
+        valores: "Diabetes: 200 mg/dL o más\nJunto con síntomas de diabetes"
       }
-    ]
+    ],
+    importancia: "Un diagnóstico temprano permite iniciar el tratamiento oportunamente y prevenir complicaciones. Si tienes factores de riesgo, consulta con tu médico sobre la frecuencia con la que debes realizarte estos exámenes."
   },
   complicaciones: {
     titulo: "Complicaciones",
