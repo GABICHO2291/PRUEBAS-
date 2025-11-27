@@ -110,43 +110,49 @@ export const diabetesInfo = {
     buenasNoticias: "Muchos de estos factores de riesgo pueden modificarse con cambios en el estilo de vida. Una alimentación saludable, actividad física regular y mantener un peso adecuado pueden reducir significativamente el riesgo de desarrollar diabetes tipo 2."
   },
   sintomas: {
-    titulo: "Síntomas",
-    descripcion: "Reconocer los síntomas de la diabetes es fundamental para un diagnóstico temprano y tratamiento oportuno.",
+    titulo: "Síntomas de la diabetes",
+    descripcion: "Los síntomas de la diabetes pueden desarrollarse gradualmente. Es importante conocerlos para buscar atención médica oportuna.",
+    importante: "Algunas personas con diabetes tipo 2 no presentan síntomas evidentes. Por eso es importante realizarse chequeos médicos regulares, especialmente si tienes factores de riesgo.",
     sintomasComunes: [
       {
-        titulo: "Sed excesiva (polidipsia)",
-        descripcion: "Necesidad constante de beber agua"
+        titulo: "Sed excesiva",
+        descripcion: "Necesidad constante de beber agua, más de lo habitual."
       },
       {
-        titulo: "Micción frecuente (poliuria)",
-        descripcion: "Especialmente durante la noche"
+        titulo: "Micción frecuente",
+        descripcion: "Necesidad de orinar con mayor frecuencia, especialmente por la noche."
       },
       {
-        titulo: "Hambre extrema (polifagia)",
-        descripcion: "Incluso después de comer"
+        titulo: "Hambre extrema",
+        descripcion: "Sensación de hambre constante, incluso después de comer."
       },
       {
-        titulo: "Pérdida de peso inexplicable",
-        descripcion: "A pesar de comer más"
+        titulo: "Pérdida de peso",
+        descripcion: "Pérdida de peso inexplicable sin cambios en la dieta."
       },
       {
-        titulo: "Fatiga y debilidad",
-        descripcion: "Cansancio constante sin razón aparente"
+        titulo: "Fatiga",
+        descripcion: "Cansancio extremo y falta de energía constante."
       },
       {
         titulo: "Visión borrosa",
-        descripcion: "Cambios en la capacidad visual"
+        descripcion: "Dificultad para ver claramente, visión nublada."
       },
       {
-        titulo: "Heridas que cicatrizan lentamente",
-        descripcion: "Cortes o moretones que tardan en sanar"
+        titulo: "Heridas que no sanan",
+        descripcion: "Cortes y heridas que tardan en cicatrizar."
       },
       {
         titulo: "Infecciones frecuentes",
-        descripcion: "Especialmente en encías, piel o vejiga"
+        descripcion: "Mayor susceptibilidad a infecciones de encías, piel o vagina."
+      },
+      {
+        titulo: "Hormigueo",
+        descripcion: "Entumecimiento u hormigueo en manos y pies."
       }
     ],
-    importante: "Si experimentas varios de estos síntomas, es importante consultar con un profesional de la salud lo antes posible."
+    preguntaFinal: "¿Tienes estos síntomas?",
+    mensajeFinal: "Si experimentas varios de estos síntomas, especialmente sed excesiva, micción frecuente y fatiga, consulta a tu médico lo antes posible. Un diagnóstico temprano es fundamental para un tratamiento efectivo."
   },
   diagnostico: {
     titulo: "Diagnóstico",
