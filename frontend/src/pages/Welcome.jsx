@@ -107,9 +107,14 @@ const Welcome = () => {
               <h3 className="text-3xl font-bold text-center mb-4">
                 Cuida tu salud con inteligencia
               </h3>
-              <p className="text-center text-blue-100 text-lg">
+              <p className="text-center text-blue-100 text-lg mb-4">
                 Información completa y educación sobre diabetes para un mejor control de tu salud.
               </p>
+              <div className="bg-blue-500 bg-opacity-20 rounded-xl p-6 mt-4">
+                <p className="text-center text-white text-base leading-relaxed">
+                  Esta aplicación le ayudará a entender mejor la diabetes y a tomar decisiones junto a su médico. Aquí podrá conocer las distintas opciones de tratamiento, sus beneficios y posibles efectos. También podrá reflexionar sobre su salud y conversar con su familia o su doctor para elegir lo mejor para usted.
+                </p>
+              </div>
             </div>
           </div>
         </div>
